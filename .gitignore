@@ -1,0 +1,38 @@
+# Reports (never commit)
+report/
+reports/
+Report/
+*.pdf
+
+# Dataset (download separately, see README)
+*.npy
+*.npz
+data/
+
+# Trained models and checkpoints
+*.h5
+*.keras
+*.ckpt
+*.pt
+*.pth
+results/models/
+results/summaries/
+checkpoints/
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# Environment and secrets
+.env
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
